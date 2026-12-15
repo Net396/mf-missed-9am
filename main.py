@@ -2,7 +2,8 @@
 
 No alarm-clock or traffic cliche: he was awake, made coffee
 like a person with time, and sat down seven minutes late
-holding both the coffee and the confidence.
+holding both the coffee and the confidence. Believable because
+everyone has lived that exact seven minutes.
 """
 import os
 
